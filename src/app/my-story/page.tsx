@@ -137,8 +137,9 @@ export default function MyStoryPage() {
                 <p>
                   After more than 10 years in London, I moved to the
                   Mediterranean island of Sardinia, where I rebuilt a house that now
-                  runs 90% on solar, located on a plot of land that grows olive
-                  trees, citrus trees and many other vegetations and herbs. I
+                  runs 90% on solar, located on a plot of land by the sea that
+                  grows olive trees, citrus trees and many other vegetations and
+                  herbs. I
                   split my time between here, London and Amsterdam and, in this
                   way, combine my passion at technology&apos;s edge with a
                   Mediterranean and outdoor life.
