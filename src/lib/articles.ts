@@ -42,7 +42,7 @@ export const articles: ArticleMeta[] = [
       "The Pirate Funnel (AARRR) Is Missing Two Stages | Ivo Weevers",
     slug: "extended-pirate-funnel",
     description:
-      "MAU is the selfie angle of app metrics: flattering, familiar and carefully framed. The well-known Pirate Funnel (AARRR) tells the real story, but it starts too late and stops too early. Here are the two stages most teams leave off the chart.",
+      "Monthly Active Users (MAU) is the selfie angle of app metrics: flattering, familiar and carefully framed. The well-known Pirate Funnel (AARRR) tells the real story, but it starts too late and stops too early. Here are the two stages most teams leave off the chart.",
     publishedAt: "2026-08-29",
     author: "Ivo Weevers",
     tags: ["mobile", "growth", "metrics"],

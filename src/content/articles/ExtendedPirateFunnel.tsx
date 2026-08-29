@@ -6,7 +6,8 @@ export function ExtendedPirateFunnel() {
   return (
     <>
       <p>
-        MAU is the selfie angle of app metrics: flattering, familiar, and
+        Monthly Active Users (MAU) is the selfie angle of app metrics:
+        flattering, familiar, and
         carefully framed. It tells you how many people turned up last month,
         which is worth knowing, but it will not tell you why they turned up,
         which part of your growth is doing the actual work, or what would happen
