@@ -37,6 +37,17 @@ export const articles: ArticleMeta[] = [
     tags: ["mobile", "product", "book"],
   },
   {
+    title: "The Pirate Funnel (AARRR) Is Missing Two Stages",
+    titleTag:
+      "The Pirate Funnel (AARRR) Is Missing Two Stages | Ivo Weevers",
+    slug: "extended-pirate-funnel",
+    description:
+      "MAU is the selfie angle of app metrics: flattering, familiar and carefully framed. The well-known Pirate Funnel (AARRR) tells the real story, but it starts too late and stops too early. Here are the two stages most teams leave off the chart.",
+    publishedAt: "2026-08-29",
+    author: "Ivo Weevers",
+    tags: ["mobile", "growth", "metrics"],
+  },
+  {
     title: "How a Bottle of Wine Helped Us Validate Our First App",
     slug: "how-a-bottle-of-wine-helped-us-validate-our-first-app",
     description:

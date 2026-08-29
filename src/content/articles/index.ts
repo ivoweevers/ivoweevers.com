@@ -6,6 +6,7 @@ import { BoostingConversionByRemovingOneWord } from "./BoostingConversionByRemov
 import { WhySpotifyNeverLetsTheMusicStop } from "./WhySpotifyNeverLetsTheMusicStop";
 import { TasteWhatYouCook } from "./TasteWhatYouCook";
 import { BottleOfWineValidateFirstApp } from "./BottleOfWineValidateFirstApp";
+import { ExtendedPirateFunnel } from "./ExtendedPirateFunnel";
 
 export const articleBodyBySlug: Record<string, ComponentType> = {
   "why-i-wrote-pocket-winners": WhyIWrotePocketWinners,
@@ -15,4 +16,5 @@ export const articleBodyBySlug: Record<string, ComponentType> = {
   "taste-what-you-cook": TasteWhatYouCook,
   "how-a-bottle-of-wine-helped-us-validate-our-first-app":
     BottleOfWineValidateFirstApp,
+  "extended-pirate-funnel": ExtendedPirateFunnel,
 };

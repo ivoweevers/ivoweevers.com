@@ -107,6 +107,18 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
               </div>
             )}
 
+            {slug === "extended-pirate-funnel" && (
+              <div className="mt-8 lg:mt-10 flex justify-center">
+                <Image
+                  src="/images/extended-pirate-funnel.png"
+                  alt="The extended pirate funnel: Awareness, Acquisition, Activation, Retention, Revenue, Referral, Reactivation"
+                  width={1024}
+                  height={317}
+                  className="w-full h-auto"
+                />
+              </div>
+            )}
+
             <div className="mt-8 lg:mt-10 text-paragraph space-y-4">
               {ArticleBody && <ArticleBody />}
             </div>
