@@ -9,7 +9,7 @@ export function HeroSection() {
       <Container>
         <div className="mx-auto max-w-4xl text-center">
           <p className="text-xl md:text-[28px] lg:text-[36px] font-medium leading-[1.2]">
-            Building mobile apps has never been easier; yet so few succeed.
+            Anyone can build an app now. Few build a successful one.
           </p>
 
           <div className="my-8 lg:my-10 flex justify-center">
@@ -24,11 +24,11 @@ export function HeroSection() {
           </div>
 
           <p className="text-xl md:text-[28px] lg:text-[36px] font-medium leading-[1.2]">
-            My new book &lsquo;
+            My new book{" "}
             <span className="font-bold italic text-accent">
               Pocket Winners
-            </span>
-            &rsquo; shows how to become one of them in this new era of A.I.
+            </span>{" "}
+            shows you how.
           </p>
 
           <div className="mt-14 flex flex-col items-center">
