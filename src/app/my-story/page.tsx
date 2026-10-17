@@ -191,7 +191,7 @@ export default function MyStoryPage() {
               <p className="mt-4 lg:mt-6 text-paragraph">
                 We are in an era in which building mobile apps has never been easier; yet so few 
                 companies create ones that succeed. This book explains how the best app teams think differently
-                through a unique Mobile Mindset, and build indispensable apps.
+                through a unique Mobile Mindset, and build successful apps.
               </p>
 
               <div className="mt-8 lg:mt-10 flex flex-wrap gap-4 items-start">
