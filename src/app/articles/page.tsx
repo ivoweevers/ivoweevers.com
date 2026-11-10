@@ -74,6 +74,11 @@ export default function ArticlesPage() {
                         [update]
                       </span>
                     )}
+                    {article.slug === "mobile-revenue-beyond-the-paywall" && (
+                      <span className="ml-2 align-middle text-base font-normal text-accent">
+                        [just added]
+                      </span>
+                    )}
                   </h2>
 
                   <p className="mt-4 lg:mt-6 text-paragraph">
