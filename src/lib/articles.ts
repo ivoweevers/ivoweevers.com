@@ -6,6 +6,16 @@ import type { ArticleMeta } from "@/types";
  */
 export const articles: ArticleMeta[] = [
   {
+    title: "Your Biggest Mobile Revenue Opportunity May Be Beyond the Paywall",
+    titleTag: "Mobile Revenue Beyond the Paywall | Ivo Weevers",
+    slug: "mobile-revenue-beyond-the-paywall",
+    description:
+      "There are two ways to make more money on mobile, and app teams spend nearly all their time on the smaller one. The bigger opportunity is changing what the business can sell now that the customer carries it in their pocket.",
+    publishedAt: "2026-09-01",
+    author: "Ivo Weevers",
+    tags: ["mobile", "strategy", "monetisation"],
+  },
+  {
     title: "How Ryanair Turned Its Mobile App into a Profit Engine",
     titleTag: "How the Ryanair App Makes Money | Ivo Weevers",
     slug: "ryanair-app-profit-engine",

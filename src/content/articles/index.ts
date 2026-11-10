@@ -7,8 +7,10 @@ import { WhySpotifyNeverLetsTheMusicStop } from "./WhySpotifyNeverLetsTheMusicSt
 import { TasteWhatYouCook } from "./TasteWhatYouCook";
 import { BottleOfWineValidateFirstApp } from "./BottleOfWineValidateFirstApp";
 import { ExtendedPirateFunnel } from "./ExtendedPirateFunnel";
+import { MobileRevenueBeyondPaywall } from "./MobileRevenueBeyondPaywall";
 
 export const articleBodyBySlug: Record<string, ComponentType> = {
+  "mobile-revenue-beyond-the-paywall": MobileRevenueBeyondPaywall,
   "why-i-wrote-pocket-winners": WhyIWrotePocketWinners,
   "ryanair-app-profit-engine": RyanairAppProfitEngine,
   "boosting-conversion-by-removing-one-word": BoostingConversionByRemovingOneWord,
