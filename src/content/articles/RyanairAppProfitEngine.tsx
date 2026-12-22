@@ -128,7 +128,7 @@ export function RyanairAppProfitEngine() {
       </p>
 
       <p>
-        And crucially, they are high-margin. Over 40% of Ryanair&apos;s
+        And crucially, they are high-margin. About a third of Ryanair&apos;s
         revenue comes from these add-ons. Not because users love add-ons, but
         because the app makes saying &ldquo;yes&rdquo; effortless. This is
         where many products get it wrong. They separate &ldquo;core
