@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 import { FollowOnLinkedIn } from "@/components/articles/FollowOnLinkedIn";
+import { BigStat } from "@/components/articles/DataViz";
 
 export function BoostingConversionByRemovingOneWord() {
   return (
@@ -96,6 +97,12 @@ export function BoostingConversionByRemovingOneWord() {
         functionality. No complex experimentation. Just one word, removed at
         the right moment.
       </p>
+
+      <BigStat
+        value="+10%"
+        label="onboarding conversion"
+        caption="Achieved by removing a single word — “Dropbox” — from the onboarding flow. No redesign, no new functionality."
+      />
 
       <p>
         The lesson is simple, but easy to overlook. We spend a lot of time

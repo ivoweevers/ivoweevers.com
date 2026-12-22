@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 import { FollowOnLinkedIn } from "@/components/articles/FollowOnLinkedIn";
+import { BigStat, StatProportionBar } from "@/components/articles/DataViz";
 
 export function RyanairAppProfitEngine() {
   return (
@@ -56,6 +57,12 @@ export function RyanairAppProfitEngine() {
         longer is optional. It&apos;s a mandatory step in the (virtual and real)
         journey. Ryanair owns this channel.
       </p>
+
+      <BigStat
+        value="100%"
+        label="digital boarding passes"
+        caption="From 2025, Ryanair went fully digital, turning the app from a convenience into a condition of flying."
+      />
 
       <figure className="my-2">
         <Image
@@ -127,6 +134,15 @@ export function RyanairAppProfitEngine() {
         where many products get it wrong. They separate &ldquo;core
         experience&rdquo; and &ldquo;monetisation.&rdquo; Ryanair merges them.
       </p>
+
+      <StatProportionBar
+        primaryValue="€4.72bn"
+        primaryLabel="ancillary revenue"
+        secondaryValue="€13.95bn"
+        secondaryLabel="total revenue"
+        fillPercent={33.8}
+        caption="Ryanair, 2025 financial year. About a third of revenue comes from ancillaries."
+      />
 
       <FollowOnLinkedIn />
 

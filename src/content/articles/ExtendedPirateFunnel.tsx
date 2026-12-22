@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 import { FollowOnLinkedIn } from "@/components/articles/FollowOnLinkedIn";
+import { StatFunnel } from "@/components/articles/DataViz";
 
 export function ExtendedPirateFunnel() {
   return (
@@ -165,6 +166,17 @@ export function ExtendedPirateFunnel() {
         60% with a better sign-up flow, hold everything else constant, and
         paying customers go from 180 to 360.
       </p>
+
+      <StatFunnel
+        steps={[
+          { label: "Aware", value: 50000 },
+          { label: "Download", value: 10000 },
+          { label: "Activate", value: 3000 },
+          { label: "Retain", value: 1800 },
+          { label: "Pay", value: 180 },
+        ]}
+        caption="An illustrative funnel. The drop-offs look brutal, but are broadly normal — RevenueCat puts the average at around 1.7% of downloads paying within 30 days."
+      />
 
       <p>
         There is another benefit too, which is that a shared funnel rallies a

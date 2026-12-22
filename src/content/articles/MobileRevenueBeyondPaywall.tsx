@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 import { FollowOnLinkedIn } from "@/components/articles/FollowOnLinkedIn";
+import { BigStat, StatProportionBar } from "@/components/articles/DataViz";
 
 export function MobileRevenueBeyondPaywall() {
   return (
@@ -135,6 +136,15 @@ export function MobileRevenueBeyondPaywall() {
         That window didn&apos;t exist before the app became compulsory.
       </p>
 
+      <StatProportionBar
+        primaryValue="€4.72bn"
+        primaryLabel="ancillary revenue"
+        secondaryValue="€13.95bn"
+        secondaryLabel="total revenue"
+        fillPercent={33.8}
+        caption="Ryanair, 2025 financial year. About a third of revenue comes from ancillaries."
+      />
+
       <p>
         Finally, higher frequency app use also encourages more direct travel
         booking through that same app, avoiding commissions to a third-party
@@ -190,6 +200,12 @@ export function MobileRevenueBeyondPaywall() {
         useful services.
       </p>
 
+      <BigStat
+        value="$6bn"
+        label="Revolut revenue, 2025"
+        caption="Across eleven separate product lines — including $936M from subscriptions alone."
+      />
+
       <p>
         If people open your app every day and all you sell them is one
         subscription, you have the best shelf in the shop and one product
@@ -208,6 +224,12 @@ export function MobileRevenueBeyondPaywall() {
         place in a video can book a stay or an experience without leaving the
         app, across a US base of around 200 million users.
       </p>
+
+      <BigStat
+        value="~200M"
+        label="TikTok users in the US"
+        caption="In May 2026 TikTok added in-app booking with Booking.com, Expedia, Trip.com, Viator, GetYourGuide and Tiqets — closing the gap between seeing a place and booking it."
+      />
 
       <p>
         TikTok is not becoming a travel agency. It is closing the gap between
