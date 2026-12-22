@@ -76,7 +76,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
           <div className="max-w-[720px] mx-auto">
             <Link
               href="/articles"
-              className="inline-block font-normal text-accent underline underline-offset-2 hover:text-accent-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent text-paragraph"
+              className="inline-flex items-center gap-1.5 text-sm font-medium text-foreground no-underline hover:text-accent transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
             >
               &lt; see all articles
             </Link>
@@ -104,7 +104,11 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
                   </p>
                 </div>
               </div>
-              <ShareArticleButton title={article.title} url={articleUrl} />
+              <ShareArticleButton
+                title={article.title}
+                url={articleUrl}
+                variant="solid"
+              />
             </div>
 
             {slug === "why-i-wrote-pocket-winners" && (
@@ -188,7 +192,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
                     <li key={a.slug} className="border-b border-border">
                       <Link
                         href={`/articles/${a.slug}`}
-                        className="block py-4 lg:py-5 text-[18px] md:text-[20px] font-medium leading-snug transition-colors hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                        className="block py-4 lg:py-5 text-[18px] md:text-[20px] font-normal leading-snug transition-colors hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
                       >
                         {a.title}
                       </Link>
