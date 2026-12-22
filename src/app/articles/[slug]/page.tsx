@@ -49,6 +49,10 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
   const ArticleBody = articleBodyBySlug[slug];
   const articleUrl = `${siteConfig.url}/articles/${article.slug}`;
   const readNext = articles.filter((a) => a.slug !== slug).slice(0, 3);
+  const publishedDate = new Date(article.publishedAt).toLocaleDateString(
+    "en-GB",
+    { day: "numeric", month: "long", year: "numeric" }
+  );
 
   return (
     <>
@@ -69,19 +73,38 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
 
       <article className="pt-5 md:pt-8 lg:pt-10 pb-21 md:pb-24 lg:pb-34">
         <Container>
-          <div className="max-w-[800px] mx-auto">
-            <div className="flex flex-wrap items-center justify-between gap-3">
-              <Link
-                href="/articles"
-                className="inline-block font-normal text-accent underline underline-offset-2 hover:text-accent-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent text-paragraph"
-              >
-                &lt; see all articles
-              </Link>
-              <ShareArticleButton title={article.title} url={articleUrl} />
-            </div>
+          <div className="max-w-[720px] mx-auto">
+            <Link
+              href="/articles"
+              className="inline-block font-normal text-accent underline underline-offset-2 hover:text-accent-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent text-paragraph"
+            >
+              &lt; see all articles
+            </Link>
 
             <div className="mt-6">
               <SectionHeading as="h1">{article.title}</SectionHeading>
+            </div>
+
+            {/* Author + date byline */}
+            <div className="mt-6 flex flex-wrap items-center justify-between gap-x-4 gap-y-3 border-y border-border py-4">
+              <div className="flex items-center gap-3">
+                <Image
+                  src="/images/ivo-profile-round.png"
+                  alt="Ivo Weevers"
+                  width={174}
+                  height={174}
+                  className="shrink-0 w-11 h-11 rounded-full object-cover"
+                />
+                <div className="text-sm leading-tight">
+                  <p className="font-semibold text-foreground">
+                    {article.author}
+                  </p>
+                  <p className="text-muted-foreground">
+                    <time dateTime={article.publishedAt}>{publishedDate}</time>
+                  </p>
+                </div>
+              </div>
+              <ShareArticleButton title={article.title} url={articleUrl} />
             </div>
 
             {slug === "why-i-wrote-pocket-winners" && (

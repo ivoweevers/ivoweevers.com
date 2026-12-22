@@ -145,7 +145,7 @@
   /* Long-form article body: serif for readability (headings/buttons stay sans). */
   .article-prose {
     font-family: var(--font-serif), Georgia, serif;
-    font-size: 18.5px;
+    font-size: 17px;
     line-height: 1.6;
   }
   .article-prose h1,
@@ -155,8 +155,8 @@
   }
   @media (min-width: 768px) {
     .article-prose {
-      font-size: 20px;
-      line-height: 1.62;
+      font-size: 19px;
+      line-height: 1.6;
     }
   }
   /* Accent "/" markers instead of discs for in-article lists. */
@@ -181,13 +181,13 @@
   /* Serif body text reused outside the article container (e.g. overview descriptions). */
   .article-prose-text {
     font-family: var(--font-serif), Georgia, serif;
-    font-size: 18.5px;
+    font-size: 17px;
     line-height: 1.6;
   }
   @media (min-width: 768px) {
     .article-prose-text {
-      font-size: 20px;
-      line-height: 1.62;
+      font-size: 19px;
+      line-height: 1.6;
     }
   }
 }

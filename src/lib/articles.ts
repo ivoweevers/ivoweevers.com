@@ -11,7 +11,7 @@ export const articles: ArticleMeta[] = [
     slug: "mobile-revenue-beyond-the-paywall",
     description:
       "There are two ways to make more money on mobile, and app teams spend nearly all their time on the smaller one. The bigger opportunity is changing what the business can sell now that the customer carries it in their pocket.",
-    publishedAt: "2026-09-01",
+    publishedAt: "2026-12-19",
     author: "Ivo Weevers",
     tags: ["mobile", "strategy", "monetisation"],
   },
@@ -21,7 +21,7 @@ export const articles: ArticleMeta[] = [
     slug: "ryanair-app-profit-engine",
     description:
       "There\u2019s a certain irony in one of Europe\u2019s most aggressively low-cost brands becoming a masterclass in high-impact digital strategy.",
-    publishedAt: "2026-03-13",
+    publishedAt: "2026-11-27",
     author: "Ivo Weevers",
     tags: ["mobile", "strategy", "case study"],
   },
@@ -32,7 +32,7 @@ export const articles: ArticleMeta[] = [
     slug: "why-spotify-never-lets-the-music-stop",
     description:
       "Driving through the Italian island of Sardinia with a patchy signal, the music never stopped, by design. How Spotify handles the Tunnel Moment to protect habits, subscriptions, and artist payouts all at once.",
-    publishedAt: "2026-06-01",
+    publishedAt: "2026-07-16",
     author: "Ivo Weevers",
     tags: ["mobile", "product", "case study"],
   },
@@ -42,7 +42,7 @@ export const articles: ArticleMeta[] = [
     slug: "why-i-wrote-pocket-winners",
     description:
       "Every now and then, you find yourself in a team where you just *know*. A successful product is no longer something you chase; it becomes the almost inevitable outcome.",
-    publishedAt: "2026-03-01",
+    publishedAt: "2026-05-09",
     author: "Ivo Weevers",
     tags: ["mobile", "product", "book"],
   },
@@ -53,7 +53,7 @@ export const articles: ArticleMeta[] = [
     slug: "extended-pirate-funnel",
     description:
       "Monthly Active Users (MAU) is the selfie angle of app metrics: flattering, familiar and carefully framed. The well-known Pirate Funnel (AARRR) tells the real story, but it starts too late and stops too early. Here are the two stages most teams leave off the chart.",
-    publishedAt: "2026-08-29",
+    publishedAt: "2026-10-23",
     author: "Ivo Weevers",
     tags: ["mobile", "growth", "metrics"],
   },
@@ -62,7 +62,7 @@ export const articles: ArticleMeta[] = [
     slug: "how-a-bottle-of-wine-helped-us-validate-our-first-app",
     description:
       "How do you get early customer feedback on a new app when you don't have customers yet? We used a bottle of wine. The conversations it sparked uncovered issues no data dashboard would have shown us.",
-    publishedAt: "2026-06-27",
+    publishedAt: "2026-06-05",
     author: "Ivo Weevers",
     tags: ["mobile", "product", "research"],
   },
@@ -72,7 +72,7 @@ export const articles: ArticleMeta[] = [
     slug: "taste-what-you-cook",
     description:
       "The best mobile opportunities are often discovered away from your desk. The gap between how apps are built and how they're actually used is usually where the strongest strategic opportunities appear.",
-    publishedAt: "2026-06-16",
+    publishedAt: "2026-08-28",
     author: "Ivo Weevers",
     tags: ["mobile", "strategy", "product"],
   },
@@ -82,7 +82,7 @@ export const articles: ArticleMeta[] = [
     slug: "boosting-conversion-by-removing-one-word",
     description:
       "On mobile, every word carries weight. Not just because screen space is limited, but because each word competes for the user\u2019s attention and, more importantly, their interpretation.",
-    publishedAt: "2026-03-13",
+    publishedAt: "2026-09-12",
     author: "Ivo Weevers",
     tags: ["mobile", "conversion", "case study"],
   },

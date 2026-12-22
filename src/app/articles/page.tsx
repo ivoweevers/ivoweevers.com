@@ -56,7 +56,7 @@ export default function ArticlesPage() {
       {/* Articles */}
       <section className="py-5 md:py-8 lg:py-10">
         <Container>
-          <div className="max-w-[800px] mx-auto">
+          <div className="max-w-[720px] mx-auto">
             <SectionHeading as="h1">Articles</SectionHeading>
 
             <div className="mt-8 lg:mt-10 divide-y divide-border">
@@ -81,6 +81,16 @@ export default function ArticlesPage() {
                     )}
                   </h2>
 
+                  <p className="mt-2 text-sm text-muted-foreground">
+                    <time dateTime={article.publishedAt}>
+                      {new Date(article.publishedAt).toLocaleDateString("en-GB", {
+                        day: "numeric",
+                        month: "long",
+                        year: "numeric",
+                      })}
+                    </time>
+                  </p>
+
                   <p className="article-prose-text mt-4 lg:mt-6">
                     {article.description}
                   </p>
@@ -102,12 +112,12 @@ export default function ArticlesPage() {
         </Container>
       </section>
 
-      <hr className="border-t border-border max-w-[800px] mx-auto" />
+      <hr className="border-t border-border max-w-[720px] mx-auto" />
 
       {/* Selected Previous Works */}
       <section className="pt-5 md:pt-8 lg:pt-10 pb-21 md:pb-24 lg:pb-34">
         <Container>
-          <div className="max-w-[800px] mx-auto">
+          <div className="max-w-[720px] mx-auto">
             <SectionHeading>Selected Previous Works</SectionHeading>
 
             <ul className="mt-6 lg:mt-8 list-disc pl-8 space-y-4 text-paragraph">
