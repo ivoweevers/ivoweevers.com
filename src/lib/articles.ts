@@ -6,12 +6,22 @@ import type { ArticleMeta } from "@/types";
  */
 export const articles: ArticleMeta[] = [
   {
+    title: "How Starbucks Uses Its Mobile App to Win Back the Caf\u00e9",
+    titleTag: "How Starbucks Uses Its App to Win Back the Caf\u00e9 | Ivo Weevers",
+    slug: "how-starbucks-wins-back-the-cafe",
+    description:
+      "On a trip to New York I ordered in the app, walked in and left having barely spoken a word. Yet Starbucks wants less of exactly that. How its app wins by owning the relationship, rewarding regulars and smoothing the operation \u2013 with the caf\u00e9 as the hero.",
+    publishedAt: "2026-12-22",
+    author: "Ivo Weevers",
+    tags: ["mobile", "strategy", "case study"],
+  },
+  {
     title: "Your Biggest Mobile Revenue Opportunity May Be Beyond the Paywall",
     titleTag: "Mobile Revenue Beyond the Paywall | Ivo Weevers",
     slug: "mobile-revenue-beyond-the-paywall",
     description:
       "There are two ways to make more money on mobile, and app teams spend nearly all their time on the smaller one. The bigger opportunity is changing what the business can sell now that the customer carries it in their pocket.",
-    publishedAt: "2026-12-19",
+    publishedAt: "2026-12-04",
     author: "Ivo Weevers",
     tags: ["mobile", "strategy", "monetisation"],
   },

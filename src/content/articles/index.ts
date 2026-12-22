@@ -8,8 +8,10 @@ import { TasteWhatYouCook } from "./TasteWhatYouCook";
 import { BottleOfWineValidateFirstApp } from "./BottleOfWineValidateFirstApp";
 import { ExtendedPirateFunnel } from "./ExtendedPirateFunnel";
 import { MobileRevenueBeyondPaywall } from "./MobileRevenueBeyondPaywall";
+import { HowStarbucksWinsBackTheCafe } from "./HowStarbucksWinsBackTheCafe";
 
 export const articleBodyBySlug: Record<string, ComponentType> = {
+  "how-starbucks-wins-back-the-cafe": HowStarbucksWinsBackTheCafe,
   "mobile-revenue-beyond-the-paywall": MobileRevenueBeyondPaywall,
   "why-i-wrote-pocket-winners": WhyIWrotePocketWinners,
   "ryanair-app-profit-engine": RyanairAppProfitEngine,
