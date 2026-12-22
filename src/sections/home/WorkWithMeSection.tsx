@@ -15,7 +15,7 @@ export function WorkWithMeSection() {
           <SectionHeading>Work with me</SectionHeading>
 
           <p className="mt-6 lg:mt-8 text-subheader">
-            As an investor and product leader, I help founders and companies
+            As an investor and product builder, I help founders and companies
             build products people keep using.
           </p>
 
@@ -69,7 +69,7 @@ export function WorkWithMeSection() {
                   Pocket Winners
                 </Link>
                 , and I speak to teams, companies and at events, and I mentor
-                product leaders. It all comes from products I&apos;ve worked on.
+                product builders. It all comes from products I&apos;ve worked on.
               </p>
             </div>
           </div>
