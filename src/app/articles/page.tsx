@@ -81,7 +81,7 @@ export default function ArticlesPage() {
                     )}
                   </h2>
 
-                  <p className="mt-4 lg:mt-6 text-paragraph">
+                  <p className="article-prose-text mt-4 lg:mt-6">
                     {article.description}
                   </p>
 

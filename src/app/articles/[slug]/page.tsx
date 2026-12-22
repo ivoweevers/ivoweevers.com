@@ -8,7 +8,7 @@ import { Container } from "@/components/layout/Container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { JsonLdArticle, JsonLdBreadcrumb } from "@/components/seo/JsonLd";
 import { articleBodyBySlug } from "@/content/articles";
-import { getArticleBySlug, getAllArticleSlugs } from "@/lib/articles";
+import { articles, getArticleBySlug, getAllArticleSlugs } from "@/lib/articles";
 import { createMetadata, siteConfig } from "@/lib/metadata";
 
 interface ArticlePageProps {
@@ -48,6 +48,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
 
   const ArticleBody = articleBodyBySlug[slug];
   const articleUrl = `${siteConfig.url}/articles/${article.slug}`;
+  const readNext = articles.filter((a) => a.slug !== slug).slice(0, 3);
 
   return (
     <>
@@ -119,49 +120,60 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
               </div>
             )}
 
-            <div className="mt-8 lg:mt-10 text-paragraph space-y-4">
+            <div className="article-prose mt-8 lg:mt-10 space-y-4">
               {ArticleBody && <ArticleBody />}
             </div>
 
-            <p className="mt-10 lg:mt-12 text-center">
-              <ShareArticleButton
-                title={article.title}
-                url={articleUrl}
-                className="justify-center"
-              />
-            </p>
-
             <hr className="mt-12 lg:mt-16 border-t border-border" />
 
-            <div className="mt-8 lg:mt-10 flex items-start gap-6">
+            <div className="mt-8 lg:mt-10 flex items-start gap-5 lg:gap-6">
               <Image
                 src="/images/ivo-profile-round.png"
                 alt="Ivo Weevers"
                 width={174}
                 height={174}
-                className="shrink-0 w-[100px] h-[100px] lg:w-[140px] lg:h-[140px] rounded-full object-cover"
+                className="shrink-0 w-[72px] h-[72px] lg:w-[88px] lg:h-[88px] rounded-full object-cover"
               />
               <div>
-                <p className="text-subheader">About the author</p>
+                <p className="text-subheader">Hi, I&apos;m Ivo.</p>
                 <p className="mt-2 text-paragraph">
-                  Hi, I&apos;m Ivo. Mobile &amp; AI Product Leader, Exited
-                  Founder, Best-Selling Author and Early-Stage Investor. Over 20
-                  years, I&apos;ve created and shipped successful, high-growth
-                  products used by millions of people. For startups, scale-ups,
-                  and enterprises. Recently I have been leading the first
-                  AI-powered education apps for schools worldwide.
+                  Mobile &amp; AI Product Leader, Exited Founder, Best-Selling
+                  Author and Early-Stage Investor. Over 20 years, I&apos;ve
+                  created and shipped successful, high-growth products used by
+                  millions of people. For startups, scale-ups, and enterprises.
+                  Recently I have been leading the first AI-powered education
+                  apps for schools worldwide.
                 </p>
+                <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3">
+                  <ShareArticleButton
+                    title={article.title}
+                    url={articleUrl}
+                    variant="solid"
+                  />
+                  <Link href="/my-story" className="link-accent text-paragraph">
+                    Read more about my book and me
+                  </Link>
+                </div>
               </div>
             </div>
 
-            <p className="mt-8 lg:mt-10 text-center">
-              <Link
-                href="/my-story"
-                className="link-accent text-paragraph"
-              >
-                Read more about my book and me
-              </Link>
-            </p>
+            {readNext.length > 0 && (
+              <div className="mt-12 lg:mt-16">
+                <p className="text-subheader">Read next</p>
+                <ul className="mt-4 border-t border-border">
+                  {readNext.map((a) => (
+                    <li key={a.slug} className="border-b border-border">
+                      <Link
+                        href={`/articles/${a.slug}`}
+                        className="block py-4 lg:py-5 text-[18px] md:text-[20px] font-medium leading-snug transition-colors hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                      >
+                        {a.title}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
           </div>
         </Container>
       </article>

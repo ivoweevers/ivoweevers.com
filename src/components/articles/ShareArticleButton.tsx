@@ -19,9 +19,15 @@ interface ShareArticleButtonProps {
   title: string;
   url: string;
   className?: string;
+  variant?: "link" | "solid";
 }
 
-export function ShareArticleButton({ title, url, className }: ShareArticleButtonProps) {
+export function ShareArticleButton({
+  title,
+  url,
+  className,
+  variant = "link",
+}: ShareArticleButtonProps) {
   const [copied, setCopied] = useState(false);
   const copyResetTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
@@ -55,7 +61,9 @@ export function ShareArticleButton({ title, url, className }: ShareArticleButton
     <Dialog onOpenChange={(open) => !open && resetCopiedState()}>
       <DialogTrigger
         className={[
-          "inline-flex items-center gap-1.5 text-paragraph font-normal text-accent underline underline-offset-2 hover:text-accent-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent",
+          variant === "solid"
+            ? "inline-flex h-11 items-center gap-2 rounded-lg bg-dark px-6 text-sm font-semibold text-white no-underline transition-colors hover:bg-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+            : "inline-flex items-center gap-1.5 text-paragraph font-normal text-accent underline underline-offset-2 hover:text-accent-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent",
           className,
         ]
           .filter(Boolean)

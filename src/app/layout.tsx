@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geologica } from "next/font/google";
+import { Geologica, Source_Serif_4 } from "next/font/google";
 import Script from "next/script";
 import { Toaster } from "sonner";
 
@@ -14,6 +14,15 @@ const geologica = Geologica({
   variable: "--font-sans",
   subsets: ["latin"],
   display: "swap",
+});
+
+// Serif used for long-form article body copy (chosen for readability).
+// Falls back to Georgia if the webfont fails to load.
+const sourceSerif = Source_Serif_4({
+  variable: "--font-serif",
+  subsets: ["latin"],
+  display: "swap",
+  style: ["normal", "italic"],
 });
 
 export const metadata: Metadata = {
@@ -61,7 +70,7 @@ export default function RootLayout({
     <html lang="en">
       <head />
       <body
-        className={`${geologica.variable} min-h-screen font-sans antialiased bg-vanilla text-foreground`}
+        className={`${geologica.variable} ${sourceSerif.variable} min-h-screen font-sans antialiased bg-vanilla text-foreground`}
       >
         <JsonLdWebSite />
         <a
