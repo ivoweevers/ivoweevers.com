@@ -9,8 +9,10 @@ import { BottleOfWineValidateFirstApp } from "./BottleOfWineValidateFirstApp";
 import { ExtendedPirateFunnel } from "./ExtendedPirateFunnel";
 import { MobileRevenueBeyondPaywall } from "./MobileRevenueBeyondPaywall";
 import { HowStarbucksWinsBackTheCafe } from "./HowStarbucksWinsBackTheCafe";
+import { FourStrategiesAiEra } from "./FourStrategiesAiEra";
 
 export const articleBodyBySlug: Record<string, ComponentType> = {
+  "four-strategies-to-compete-in-the-ai-era": FourStrategiesAiEra,
   "how-starbucks-wins-back-the-cafe": HowStarbucksWinsBackTheCafe,
   "mobile-revenue-beyond-the-paywall": MobileRevenueBeyondPaywall,
   "why-i-wrote-pocket-winners": WhyIWrotePocketWinners,

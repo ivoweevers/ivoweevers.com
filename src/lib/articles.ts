@@ -6,6 +6,16 @@ import type { ArticleMeta } from "@/types";
  */
 export const articles: ArticleMeta[] = [
   {
+    title: "Anyone Can Build an App Now: Four Strategies to Compete in the AI Era",
+    titleTag: "Four Strategies to Compete in the AI Era | Ivo Weevers",
+    slug: "four-strategies-to-compete-in-the-ai-era",
+    description:
+      "AI has made apps quick and cheap to build, so optimisation alone no longer sets you apart. A simple two-by-two \u2013 Deepen, Elevate, Broaden and Cross over \u2013 shows four ways to offer something your app doesn\u2019t today, drawing on what rivals can\u2019t easily copy.",
+    publishedAt: "2026-12-23",
+    author: "Ivo Weevers",
+    tags: ["mobile", "strategy", "AI"],
+  },
+  {
     title: "How Starbucks Uses Its Mobile App to Win Back the Caf\u00e9",
     titleTag: "How Starbucks Uses Its App to Win Back the Caf\u00e9 | Ivo Weevers",
     slug: "how-starbucks-wins-back-the-cafe",
